@@ -1,0 +1,209 @@
+# AI-Powered NDIS Barber Booking Platform
+
+## 1. Concept Overview
+
+A self-service booking website and mobile app that connects NDIS participants (or their carers/support coordinators) with vetted local barbers who can meet specific disability-related needs.
+
+This is not just a marketplace — it’s an intelligent matching system.
+
+---
+
+## 2. Core Value Proposition
+
+* Matches clients with barbers based on **specific support needs**
+* Focus on **mobile + in-home services**
+* Built for **NDIS compliance and invoicing**
+* Prioritises **comfort, consistency, and accessibility**
+
+---
+
+## 3. Key Users
+
+### Clients
+
+* NDIS participants
+* Carers / family
+* Support coordinators
+
+### Providers
+
+* Mobile barbers
+* Grooming support workers
+
+---
+
+## 4. Core Features
+
+### 4.1 Smart AI Matching Engine
+
+Users input needs such as:
+
+* Sensory sensitivity (noise, touch)
+* Mobility limitations
+* Communication preferences
+* Location (suburb)
+* Preferred schedule
+
+AI matches with barbers based on:
+
+* Skills & certifications
+* Experience with disabilities
+* Equipment (quiet clippers, mobile setup)
+* Proximity
+* Ratings from similar clients
+
+---
+
+### 4.2 Barber Profiles (Highly Detailed)
+
+Each barber has:
+
+* Suburbs serviced
+* Travel radius
+* Experience tags (autism-friendly, wheelchair access, etc.)
+* Availability calendar
+* Pricing (NDIS-friendly hourly structure)
+* Reviews from carers/participants
+
+---
+
+### 4.3 Self-Booking System
+
+* Real-time availability
+* Book recurring appointments
+* Choose same barber every time
+* Add notes (triggers, preferences)
+
+---
+
+### 4.4 NDIS Integration
+
+* Auto-generated invoices (NDIS-compliant)
+* Line items mapped to support categories
+* Export for plan managers
+
+---
+
+### 4.5 Route Optimization for Barbers
+
+* Suggest grouped bookings in same suburb
+* Reduce travel time
+* Increase daily earnings
+
+---
+
+### 4.6 Trust & Safety Layer
+
+* ID verification for barbers
+* Insurance checks
+* Working with children check (if needed)
+* Ratings based on disability-specific care
+
+---
+
+## 5. AI Layer (What Makes It Different)
+
+### Matching Logic
+
+* Not just distance-based
+* Learns from:
+
+  * Successful bookings
+  * Client preferences
+  * Repeat matches
+
+### Smart Suggestions
+
+* “Clients like you preferred this barber”
+* Suggest quieter times of day
+* Recommend recurring schedules
+
+---
+
+## 6. Monetization Model
+
+### Option 1: Commission
+
+* Take 10–20% per booking
+
+### Option 2: Subscription for Barbers
+
+* Monthly fee for access to clients
+
+### Option 3: Hybrid
+
+* Lower commission + subscription
+
+### Extra Revenue
+
+* Featured listings
+* Priority placement in search
+
+---
+
+## 7. MVP Build (Start Simple)
+
+### Phase 1 (Fast Launch)
+
+* Website only
+* Manual suburb-based barber database
+* Basic filters (location + needs tags)
+* Booking request system (not fully automated)
+
+### Phase 2
+
+* Full booking calendar
+* Payment + invoicing
+* AI matching v1
+
+### Phase 3
+
+* Mobile app
+* Advanced AI recommendations
+* Route optimization
+
+---
+
+## 8. Tech Stack Suggestion
+
+* Frontend: React / Next.js
+* Mobile: React Native
+* Backend: Node.js
+* Database: PostgreSQL
+* AI: OpenAI API or custom matching logic
+* Maps: Google Maps API
+
+---
+
+## 9. Go-To-Market Strategy
+
+### Supply First (Critical)
+
+* Recruit barbers in each suburb
+* Train them in disability-friendly service
+
+### Then Demand
+
+* Partner with:
+
+  * Support coordinators
+  * NDIS providers
+  * Group homes
+
+---
+
+## 10. Key Risk (Be Honest)
+
+* If you don’t have enough barbers per suburb, the platform fails
+* If AI matching is weak, users won’t trust it
+* Trust & reliability matter more than tech early on
+
+---
+
+## 11. Simple Version of the Idea
+
+“Uber for disability-friendly barbers — but smarter, safer, and NDIS-ready.”
+
+---
+
+If expanded properly, this can become a full **NDIS personal care marketplace**, not just barbering.
